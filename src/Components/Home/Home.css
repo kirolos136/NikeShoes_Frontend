@@ -1,0 +1,70 @@
+.homeSection{
+    padding: 20px;
+    min-height: 100vh;
+    display: flex;
+    align-items: center;
+    justify-content: space-evenly;
+}
+
+.homeHeader{
+    font-size: 72px;
+    font-weight: bold;
+}
+
+.homeContentDiv{
+    display: flex;
+    flex-direction: column;
+    align-items: flex-start;
+}
+
+.homeFirstpTag{
+    font-size: 24px;
+    margin-bottom: 2rem;
+    color:rgb(176, 51, 1);
+    font-weight: bold;
+}
+
+.homeSecondpTag{
+    margin-top: 2rem;
+    font-size: 18px;
+}
+
+.homeSecondSpan{
+    color: #fb8e21ff;
+}
+
+.homeButton{
+    background: #fb8e21ff;
+    color: white;
+    font-size: medium;
+    font-weight: bold;
+    padding: 10px 20px;
+    border: none;
+    border-radius: 15px;
+    cursor: pointer;
+    margin-top: 2rem;
+    margin-bottom:2rem;
+    transition: background 0.3s ease, transform 0.3s ease;
+    position: relative;
+}
+
+.homeStatistics{
+    display: flex;
+    gap: 50px;
+}
+
+.homeButton:hover{
+    background: rgb(255, 77, 0);
+    transform: translateY(-10px);
+}
+
+@media screen and (max-width:800px){
+    .homeSection{
+        padding: 20px;
+        min-height: 100vh;
+        display: flex;
+        flex-direction: column;
+        align-items: center;
+        gap: 60px;
+    }
+}

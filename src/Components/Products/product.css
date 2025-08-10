@@ -1,0 +1,29 @@
+.products{
+    display: flex;
+    flex-direction: column;
+    min-height: 100vh;
+    gap:30px;
+    padding: 3rem;
+}
+
+.productsTitle{
+    font-size: 50px;
+    font-weight: bold;
+}
+
+.productsDescription{
+    color: rgb(105, 105, 105);
+    font-size: 20px;
+}
+
+.productsTitle span{
+    color: brown;
+}
+
+.ProductsAvialable{
+    display: flex;
+    width: 100%;
+    flex-wrap: wrap;
+    justify-content: space-evenly;
+    flex-shrink:initial;
+}

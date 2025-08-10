@@ -1,0 +1,42 @@
+.mainProductCotainer{
+    display: flex;
+    flex-direction: column;
+    gap: 0.5rem;
+    padding: 1rem;
+}
+
+.imageProductCotainer{
+    background: rgb(251, 177, 104);
+    width: 300px;
+    height: 300px;
+    display: flex;
+    justify-content: center;
+    text-align: center;
+    border:rgb(251, 177, 104);
+    border-radius: 30px;
+    cursor: pointer;
+}
+
+.productContent{
+    margin-left: 1rem;
+}
+
+.productImage{
+    width: 280px;
+    height: 280px;
+    object-fit: cover;
+}
+
+.productRating{
+    color: gray;
+    font-weight:normal;
+}
+
+.productStar{
+    color: rgb(253, 93, 20);
+}
+
+.productPrice{
+    color:brown;
+}
+

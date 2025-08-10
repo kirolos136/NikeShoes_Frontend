@@ -74,4 +74,4 @@ This project is licensed under the **MIT License** — you’re free to use and 
 ---
 
 ## 🔗 Live Demo
-👉 [Click here to open the app](https://kirolos136.github.io/NikeShoes_Frontend)  
+👉 [Click here to open the app](https://kirolos136.github.io/Responsive_LandingPage)  
